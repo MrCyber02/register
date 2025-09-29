@@ -1,0 +1,6 @@
+{
+  "description": "Omar personal site",
+  "subdomain": "omar",
+  "owner": { "github": "MrCyber02" },
+  "record": { "CNAME": "MrCyber02.github.io" }
+}
